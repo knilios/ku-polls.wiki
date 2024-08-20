@@ -1,5 +1,0 @@
-# Vision
-
-# Purpose
-
-# Goals
