@@ -1,6 +1,6 @@
 # KU Polls Project Plan 
 
-Author:      
+Author: Kristawan Jaroenrad
 Revised: 20 Aug 2024
 
 ## Statement of Work
