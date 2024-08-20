@@ -53,7 +53,7 @@ Each iteration starts on Monday and ends on Sunday.
 - Bitbucket for source code management, issue tracking, and automated testing.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
-- Visual Studio code IDE and VIM for coding and running tests.
+- Visual Studio code IDE for coding and running tests.
 
 
 ## Timeline
