@@ -10,3 +10,4 @@ This application will be created to hold online polls and surveys. It will use `
 4. [[Domain Model]]
 5. [Iteration 1 Plan](Iteration-1-Plan)
 6. [Iteration 2 Plan](Iteration-2-Plan)
+8. [Iteration 3 Plan](Iteration-3-Plan)
